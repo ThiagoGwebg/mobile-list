@@ -34,8 +34,9 @@ export default function Login() {
             }
 
             setTimeout(() => {
-                if (email == 'mauricioaneves@terra.com.br' && password == '1234') {
+                if (email == 'a' && password == 'a') {
                     Alert.alert('Sucesso', 'Logado com Suceso');
+                    navigation.reset({routes:[{name:"TabsF"}]})
                 } else {
                     Alert.alert('Erro', 'Usuário não encontrado');
                 }
